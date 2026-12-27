@@ -65,3 +65,8 @@ Fe_captacao,COG3182,P,PiuB,"Integral membrane siderophore reductase FoxB, contai
 Fe_captacao,COG2375,P,ViuB,"NADPH-dependent ferric siderophore reductase, contains FAD-binding and SIP domains"
 Fe_captacao,COG4114,P,FhuF,"Ferric iron reductase protein FhuF, involved in iron transport"
 Fe_captacao,COG4097,P,,Predicted ferric reductase
+Fe_captacao,COG4559,P,,"ABC-type hemin transport system, ATPase component"
+Fe_captacao,COG3182,P,PiuB,"Integral membrane siderophore reductase FoxB, contains PepSY domain"
+Fe_captacao,COG2375,P,ViuB,"NADPH-dependent ferric siderophore reductase, contains FAD-binding and SIP domains"
+Fe_captacao,COG4114,P,FhuF,"Ferric iron reductase protein FhuF, involved in iron transport"
+Fe_captacao,COG4097,P,,Predicted ferric reductase
