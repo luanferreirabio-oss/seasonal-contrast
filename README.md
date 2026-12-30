@@ -36,10 +36,10 @@ All data files use the same field codes, and the scripts join soil and metagenom
 
 | Code | Island |
 |---|---|
-| P1 | Santana |
-| P2 | Santaninha |
-| P3 | Angapijó |
-| P4 | Conceição |
+| P1 | Angapijó |
+| P2 | Conceição |
+| P3 | Santana |
+| P4 | Santaninha |
 | P5 | São Joaquim |
 | P6 | Tauaré |
 
