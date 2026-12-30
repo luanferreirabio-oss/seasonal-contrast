@@ -1,9 +1,23 @@
-import pandas as pd, numpy as np, itertools, json
+"""Water: principal component analysis and Spearman correlations computed on the pooled
+set (n = 51) and within each campaign. Reproduces Section 3.3, Fig. 4 and
+data/03_spearman_correlations_105_pairs.csv. Results are written to outputs/."""
+import itertools
+import json
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
 from scipy import stats
+
+ROOT = Path(__file__).resolve().parents[1]
+DATA = ROOT / 'data'
+OUT = ROOT / 'outputs'
+OUT.mkdir(exist_ok=True)
+
 pd.set_option('display.width',260)
-w=pd.read_csv('a3/agua_corrigida.csv')
+w=pd.read_csv(DATA/'01_water_51_samples.csv')
 RET=['Na','K','Ca','Mg','Mn','Cu','Ba','Zn','Sr','SO4','Cl','H4SiO4','Dureza','Alcalinidade','COT']
-# imputa as 3 celulas ausentes (SO4 e Cl de C1) pela mediana da campanha, so para a PCA
+# imputa as 2 celulas ausentes (SO4 e Cl de C1) pela mediana da campanha, so para a PCA
 wp=w.copy()
 for v in ['SO4','Cl']:
     for c in ['C1','C2']:
@@ -29,13 +43,13 @@ for nm,cols in VAR.items():
     print(f"  PC1 mediana: C1={np.median(s1):+.2f} C2={np.median(s2):+.2f} | M={np.median(sM):+.2f} J={np.median(sJ):+.2f}")
     if nm.startswith('14'):
         out=pd.DataFrame(sc[:,:2],columns=['PC1','PC2']); out['camp']=wp.camp.values; out['est']=wp.est.values
-        out.to_csv('a3/T_PCA_scores.csv',index=False)
-        pd.DataFrame(Vt[:2].T,index=cols,columns=['PC1','PC2']).round(3).to_csv('a3/TS3_PCA_cargas.csv')
+        out.to_csv(OUT/'T_PCA_scores.csv',index=False)
+        pd.DataFrame(Vt[:2].T,index=cols,columns=['PC1','PC2']).round(3).to_csv(OUT/'TS3_PCA_cargas.csv')
         json.dump(dict(pc1=round(expl[0],1),pc2=round(expl[1],1),
                        med_C1=round(float(np.median(s1)),2),med_C2=round(float(np.median(s2)),2),
                        med_M=round(float(np.median(sM)),2),med_J=round(float(np.median(sJ)),2),
                        cargas={k:round(float(v),3) for k,v in list(l.items())[:6]}),
-                  open('a3/R_pca.json','w'),indent=1)
+                  open(OUT/'R_pca.json','w'),indent=1)
 
 print("\n"+"="*80); print("CORRELACOES: agrupada (n=51) vs dentro de cada campanha"); print("="*80)
 rows=[]
@@ -52,7 +66,7 @@ for col,q in [('p','q'),('p_C1','q_C1'),('p_C2','q_C2')]:
     pv=co[col].values; m=len(pv); o=np.argsort(pv)
     qq=np.minimum.accumulate((pv[o]*m/(np.arange(m)+1))[::-1])[::-1]
     f=np.empty(m); f[o]=np.minimum(qq,1.0); co[q]=f.round(3)
-co.to_csv('a3/TS4_correlacoes.csv',index=False)
+co.to_csv(OUT/'TS4_correlacoes.csv',index=False)
 print("\n-- pares usados na Discussao --")
 for pr in ['Cu-COT','K-COT','K-Cu','Mn-COT','Ca-Dureza','Ca-Mg','K-Mg','Na-Mn','Mn-Cu','Alcalinidade-COT']:
     r=co[co.par==pr]
@@ -69,4 +83,4 @@ print(f"\n-- pares em que o sinal se inverte dentro de alguma campanha: {len(inv
 json.dump(dict(bloco_min=float(sub.rho.min()),bloco_max=float(sub.rho.max()),
                bloco_C1=[float(sub.rho_C1.min()),float(sub.rho_C1.max())],
                bloco_C2=[float(sub.rho_C2.min()),float(sub.rho_C2.max())],
-               n_inv=len(inv),n_pares=len(co)),open('a3/R_corr.json','w'),indent=1)
+               n_inv=len(inv),n_pares=len(co)),open(OUT/'R_corr.json','w'),indent=1)

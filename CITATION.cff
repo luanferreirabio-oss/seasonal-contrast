@@ -1,0 +1,52 @@
+cff-version: 1.2.0
+message: "If you use these data or code, please cite the article and this repository."
+title: "From River to Soil — data and analysis code"
+version: 1.0.3
+doi: 10.5281/zenodo.23674471
+type: dataset
+license:
+  - CC-BY-4.0
+  - MIT
+repository-code: "https://github.com/luanferreirabio-oss/seasonal-contrast"
+keywords:
+  - floodplain
+  - river hydrochemistry
+  - cation exchange
+  - metagenomics
+  - Tocantins River
+  - Eastern Amazon
+authors:
+  - family-names: Ferreira
+    given-names: Luan Daniel Silva
+    orcid: "https://orcid.org/0000-0001-9187-6988"
+    affiliation: "Programa de Pós-Graduação em Ciências Ambientais, Instituto de Geociências, Universidade Federal do Pará"
+  - family-names: Cordeiro
+    given-names: Leonardo Corrêa
+    orcid: "https://orcid.org/0000-0001-9620-4005"
+    affiliation: "Programa de Pós-Graduação em Ciências Ambientais, Instituto de Geociências, Universidade Federal do Pará"
+  - family-names: Berrêdo da Silva
+    given-names: José Francisco
+    orcid: "https://orcid.org/0000-0002-8590-2462"
+    affiliation: Museu Paraense Emílio Goeldi
+  - family-names: Vilhena
+    given-names: Maria do Perpétuo Socorro Progene
+    orcid: "https://orcid.org/0009-0005-5493-695X"
+    affiliation: Universidade Federal Rural da Amazônia
+  - family-names: Cardenas Alegria
+    given-names: Oscar Victor
+    orcid: "https://orcid.org/0000-0002-1914-478X"
+    affiliation: Universidade Federal do Pará
+  - family-names: Ramos
+    given-names: Rommel Thiago Jucá
+    orcid: "https://orcid.org/0000-0002-8032-1474"
+    affiliation: Universidade Federal do Pará
+  - family-names: Matos
+    name-particle: de
+    given-names: Christiene Rafaela Lucas
+    orcid: "https://orcid.org/0000-0002-0605-7169"
+    affiliation: Universidade Federal do Pará
+  - family-names: Sousa
+    name-particle: de
+    given-names: Marcos Paulo Alves
+    orcid: "https://orcid.org/0000-0002-3379-4754"
+    affiliation: "Museu Paraense Emílio Goeldi; Programa de Pós-Graduação em Inteligência Territorial e Sustentabilidade, Centro Universitário do Estado do Pará"

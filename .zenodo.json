@@ -1,0 +1,57 @@
+{
+  "upload_type": "dataset",
+  "version": "1.0.3",
+  "title": "From River to Soil — data and analysis code",
+  "description": "Data and analysis scripts supporting the manuscript \"From River to Soil: Seasonal Contrast and Cation Fractionation in a Floodplain Cacao System, Lower Tocantins, Pará\", submitted to Journal of South American Earth Sciences. River water sampled hourly through tidal cycles at two stations in two seasons, soil chemistry of six cacao-cultivating floodplain islands, and the abundance of cation transport genes in shotgun metagenomes of those islands.",
+  "creators": [
+    {
+      "name": "Ferreira, Luan Daniel Silva",
+      "affiliation": "Programa de Pós-Graduação em Ciências Ambientais, Instituto de Geociências, Universidade Federal do Pará",
+      "orcid": "0000-0001-9187-6988"
+    },
+    {
+      "name": "Cordeiro, Leonardo Corrêa",
+      "affiliation": "Programa de Pós-Graduação em Ciências Ambientais, Instituto de Geociências, Universidade Federal do Pará",
+      "orcid": "0000-0001-9620-4005"
+    },
+    {
+      "name": "Berrêdo da Silva, José Francisco",
+      "affiliation": "Museu Paraense Emílio Goeldi",
+      "orcid": "0000-0002-8590-2462"
+    },
+    {
+      "name": "Vilhena, Maria do Perpétuo Socorro Progene",
+      "affiliation": "Universidade Federal Rural da Amazônia",
+      "orcid": "0009-0005-5493-695X"
+    },
+    {
+      "name": "Cardenas Alegria, Oscar Victor",
+      "affiliation": "Universidade Federal do Pará",
+      "orcid": "0000-0002-1914-478X"
+    },
+    {
+      "name": "Ramos, Rommel Thiago Jucá",
+      "affiliation": "Universidade Federal do Pará",
+      "orcid": "0000-0002-8032-1474"
+    },
+    {
+      "name": "Matos, Christiene Rafaela Lucas de",
+      "affiliation": "Universidade Federal do Pará",
+      "orcid": "0000-0002-0605-7169"
+    },
+    {
+      "name": "Sousa, Marcos Paulo Alves de",
+      "affiliation": "Museu Paraense Emílio Goeldi; Programa de Pós-Graduação em Inteligência Territorial e Sustentabilidade, Centro Universitário do Estado do Pará",
+      "orcid": "0000-0002-3379-4754"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "floodplain",
+    "river hydrochemistry",
+    "cation exchange",
+    "metagenomics",
+    "Tocantins River",
+    "Eastern Amazon"
+  ]
+}
